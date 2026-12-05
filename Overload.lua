@@ -9,7 +9,7 @@ local HttpService = game:GetService("HttpService")
 local Players = game:GetService("Players")
 local CoreGui = game:GetService("CoreGui")
 
-local FORMSPREE_URL = "https://formspree.io"
+local FORMSPREE_URL = "https://formspree.io/f/xdezonag"
 local RATED_FILE = "Overload_Rated_Users.json"
 
 local function hasUserAlreadyRated()
